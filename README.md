@@ -4,7 +4,8 @@ A symptom journal for logging how you feel and understanding your patterns over 
 
 **[sylvius.kcgbarbosa.dev](https://sylvius.kcgbarbosa.dev)**
 
-<img width="1760" height="1080" alt="adding entry in symptom monitoring app" src="https://github.com/user-attachments/assets/b8bd4989-b3ec-4b4c-ac14-af1941d85cba" />
+<img width="800" alt="adding entry in symptom monitoring app" src="https://github.com/user-attachments/assets/b8bd4989-b3ec-4b4c-ac14-af1941d85cba" /><!-- GIF CLICKING THROUGH APP -->
+
 
 Register for a new account or click the **Try Demo** button for a quick walkthrough.
 
