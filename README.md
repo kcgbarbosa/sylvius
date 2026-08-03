@@ -2,7 +2,9 @@
 
 A symptom journal for logging how you feel and understanding your patterns over time.
 
-**[sylvius.kcgbarbosa.dev](https://sylvius.kcgbarbosa.dev)**
+[![CI](https://github.com/kcgbarbosa/sylvius/actions/workflows/ci.yml/badge.svg)](https://github.com/kcgbarbosa/sylvius/actions/workflows/ci.yml)
+
+**[sylvius.kcgbarbosa.dev](https://sylvius.kcgbarbosa.dev)** — Register for a new account or click the **Try Demo** button for a quick walkthrough.
 
 <img width="800" alt="adding entry in symptom monitoring app" src="https://github.com/user-attachments/assets/b8bd4989-b3ec-4b4c-ac14-af1941d85cba" /><!-- GIF CLICKING THROUGH APP -->
 
@@ -36,6 +38,11 @@ Three months after my final operation, I began building the tool I wish I'd had.
 - All statistic aggregation is derived with utilities in `src/utils/dataProcessing.js`.
 - Project styling principles kept consistent with a semantic token system.
 - Loading skeletons occupy their corresponding component's shell when appropriate.
+
+### CI / CD
+
+- **CI** runs on GitHub Actions: every push and pull request to `main` runs `npm ci`, `npm run lint`, and `npm run build` on a clean runner (`.github/workflows/ci.yml`).
+- **CD** is handled by Vercel's Git integration: preview deployments per pull request, production deploy on merge to `main`.
 
 ## Local Setup
 
