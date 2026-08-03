@@ -43,7 +43,6 @@ Three months after my final operation, I began building the tool I wish I'd had.
 
 - **CI** runs on GitHub Actions: every push and pull request to `main` runs `npm ci`, `npm run lint`, and `npm run build` on a clean runner (`.github/workflows/ci.yml`).
 - **CD** is handled by Vercel's Git integration: preview deployments per pull request, production deploy on merge to `main`.
-- See [`docs/adr/0001-ci-cd-pipeline.md`](docs/adr/0001-ci-cd-pipeline.md) for the reasoning.
 
 ## Local Setup
 
