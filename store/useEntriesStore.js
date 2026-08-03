@@ -124,7 +124,7 @@ export const useEntriesStore = create((set, get) => ({
         .select('*');
       if (error) throw error;
       set({ entries: sortEntriesByDate(data), error: null });
-    } catch (err) {
+    } catch {
       set({ error: "Something went wrong", entries: [] });
     } finally {
       set({ loading: false });

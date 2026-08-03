@@ -1,7 +1,7 @@
 import { supabase } from '../src/config/supabase'
 import { create } from 'zustand';
 
-export const useAuthStore = create((set, get) => ({
+export const useAuthStore = create((set) => ({
   session: null,
   loading: true,
   isDemoMode: false,
@@ -17,7 +17,7 @@ export const useAuthStore = create((set, get) => ({
 
   signOut: async () => {
     set({ loading: true });
-    const data = await supabase.auth.signOut();
+    await supabase.auth.signOut();
     set({ session: null, loading: false });
   }
 }));
