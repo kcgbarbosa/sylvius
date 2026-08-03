@@ -26,4 +26,12 @@ export default defineConfig([
       "no-unused-vars": ["error", { varsIgnorePattern: "^[A-Z_]" }],
     },
   },
+  {
+    // shadcn/ui generated files: don't lint-gate vendored output
+    files: ["src/components/ui/**", "src/hooks/use-mobile.js"],
+    rules: {
+      "react-refresh/only-export-components": "off",
+      "react-hooks/set-state-in-effect": "off",
+    },
+  },
 ]);
