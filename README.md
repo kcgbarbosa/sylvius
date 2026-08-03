@@ -2,6 +2,8 @@
 
 A symptom journal for logging how you feel and understanding your patterns over time.
 
+[![CI](https://github.com/kcgbarbosa/sylvius/actions/workflows/ci.yml/badge.svg)](https://github.com/kcgbarbosa/sylvius/actions/workflows/ci.yml)
+
 **[sylvius.kcgbarbosa.dev](https://sylvius.kcgbarbosa.dev)** — Register for a new account or click the **Try Demo** button for a quick walkthrough.
 
 
@@ -34,13 +36,19 @@ Three months after my final operation, I began building the tool I wish I'd had.
 - Project styling principles kept consistent with a semantic token system.
 - Loading skeletons occupy their corresponding components shell when appropiate.
 
+### CI / CD
+
+- **CI** runs on GitHub Actions: every push and pull request to `main` runs `npm ci`, `npm run lint`, and `npm run build` on a clean runner (`.github/workflows/ci.yml`).
+- **CD** is handled by Vercel's Git integration: preview deployments per pull request, production deploy on merge to `main`.
+- See [`docs/adr/0001-ci-cd-pipeline.md`](docs/adr/0001-ci-cd-pipeline.md) for the reasoning.
+
 ## Local Setup
 
 Requires Node 18+.
 
 ```bash
-git clone https://github.com/kcgbarbosa/symptoms-monitor.git
-cd symptoms-monitor
+git clone https://github.com/kcgbarbosa/sylvius.git
+cd sylvius
 npm install
 npm run dev
 ```

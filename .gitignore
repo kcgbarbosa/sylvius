@@ -6,4 +6,5 @@
 .vscode/
 .idea/
 /sylvius-media-assets
-/docs
+/docs/*
+!/docs/adr/
