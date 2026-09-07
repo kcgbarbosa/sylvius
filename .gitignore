@@ -7,3 +7,5 @@
 .idea/
 /sylvius-media-assets
 /docs
+# Project index doc: kept in the repo, deliberately not public
+SM-PROJECT-INDEX.md
